@@ -1,0 +1,25 @@
+{
+  "name": "seloroyale",
+  "version": "2.1.8_1",
+  "description": "A Node.js 2017 Clash Royale Server (v2.1.8) - SeloRoyale",
+  "main": "index.js",
+  "scripts": {
+    "start": "node .",
+    "test": "node -e \"require('./Protocol/LogicScrollMessageFactory'); require('./Core/LogicBattle'); console.log('ok')\""
+  },
+  "keywords": [],
+  "author": "selo",
+  "license": "ISC",
+  "dependencies": {
+    "figlet": "^1.9.4",
+    "mongoose": "^9.1.5",
+    "simple-rc4": "^0.0.1-b"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.1",
+    "eslint-config-standard": "^17.0.0",
+    "eslint-plugin-import": "^2.25.2",
+    "eslint-plugin-n": "^15.0.0",
+    "eslint-plugin-promise": "^6.0.0"
+  }
+}
